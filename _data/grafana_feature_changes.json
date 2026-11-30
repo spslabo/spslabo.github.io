@@ -1,6 +1,24 @@
 {
   "changes": [
     {
+      "date": "2026-11-30",
+      "flag": "appPlatform.sdkNatsInformers",
+      "change": "new",
+      "sha": "a3e2c42",
+      "commit_url": "https://github.com/grafana/grafana/commit/a3e2c429e44fb3961ebdda86d09071d524cdc0ce",
+      "detected_at": "2026-11-30T19:28:27Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-11-30",
+      "flag": "alerting.legacyGroupsMigration",
+      "change": "new",
+      "sha": "6e4dd90",
+      "commit_url": "https://github.com/grafana/grafana/commit/6e4dd90a512dab834b30b722b8dc4651b216ef59",
+      "detected_at": "2026-11-30T19:28:27Z",
+      "stage": "Experimental"
+    },
+    {
       "date": "2026-11-27",
       "flag": "authz.legacyUserPermissionsSearch",
       "change": "new",

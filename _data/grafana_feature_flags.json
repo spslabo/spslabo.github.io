@@ -1,8 +1,8 @@
 {
   "source_url": "https://github.com/grafana/grafana/blob/main/pkg/services/featuremgmt/registry.go",
-  "total": 425,
+  "total": 427,
   "counts_by_stage": {
-    "Experimental": 308,
+    "Experimental": 310,
     "PrivatePreview": 14,
     "PublicPreview": 45,
     "GA": 53,
@@ -53,6 +53,11 @@
       "name": "alerting.hybridSearch",
       "stage": "Experimental",
       "description": "Enables hybrid (lexical and semantic) search for alert rules in unified storage"
+    },
+    {
+      "name": "alerting.legacyGroupsMigration",
+      "stage": "Experimental",
+      "description": "Adds a Legacy groups tab to the Grafana-managed rule list pages, for converting evaluation groups into subfolders. Needs alerting.gmaOnlyListView"
     },
     {
       "name": "alerting.manualAssistantInvestigation",
@@ -273,6 +278,11 @@
       "name": "annotationPermissionUpdate",
       "stage": "GA",
       "description": "Change the way annotation permissions work by scoping them to folders and dashboards."
+    },
+    {
+      "name": "appPlatform.sdkNatsInformers",
+      "stage": "Experimental",
+      "description": "Use Grafana App SDK informers for supported controllers in NATS-enabled deployments"
     },
     {
       "name": "appPlatformGrpcClientAuth",
