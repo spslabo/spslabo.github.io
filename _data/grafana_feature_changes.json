@@ -1,6 +1,80 @@
 {
   "changes": [
     {
+      "date": "2026-12-01",
+      "flag": "dashboard.notebookAnnotations",
+      "change": "new",
+      "sha": "8ac294b",
+      "commit_url": "https://github.com/grafana/grafana/commit/8ac294b5de684ec2477518067986e851ddd0e23e",
+      "detected_at": "2026-12-02T02:58:57Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-12-01",
+      "flag": "alertingImportAlertmanagerAPI",
+      "change": "stage_change",
+      "sha": "f9786bb",
+      "commit_url": "https://github.com/grafana/grafana/commit/f9786bb205ef54c9ea439326ef32a8f05568a8e8",
+      "detected_at": "2026-12-02T02:58:57Z",
+      "from_stage": "PublicPreview",
+      "to_stage": "GA"
+    },
+    {
+      "date": "2026-12-01",
+      "flag": "dataviz.colorByValue",
+      "change": "new",
+      "sha": "a61dc1b",
+      "commit_url": "https://github.com/grafana/grafana/commit/a61dc1b623abf4a9ff8d02bb669661540b16c716",
+      "detected_at": "2026-12-02T02:58:57Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-12-01",
+      "flag": "alerting.syncExternalAlertmanager",
+      "change": "stage_change",
+      "sha": "af80fee",
+      "commit_url": "https://github.com/grafana/grafana/commit/af80fee1aeb94160557e95b1ce6e98bf02a31d1b",
+      "detected_at": "2026-12-02T02:58:57Z",
+      "from_stage": "PrivatePreview",
+      "to_stage": "GA"
+    },
+    {
+      "date": "2026-12-01",
+      "flag": "search.elasticsearchPilot",
+      "change": "new",
+      "sha": "d906294",
+      "commit_url": "https://github.com/grafana/grafana/commit/d9062946a4e36251aea4419710e9310e99d41cd9",
+      "detected_at": "2026-12-02T02:58:57Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-12-01",
+      "flag": "alerting.remoteSmtpDisabled",
+      "change": "new",
+      "sha": "6e8f7b2",
+      "commit_url": "https://github.com/grafana/grafana/commit/6e8f7b252fc636ab26df081aa49cb71819dc5d55",
+      "detected_at": "2026-12-02T02:58:57Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-12-01",
+      "flag": "grafana.folderPickerSearchFullPath",
+      "change": "new",
+      "sha": "392bce8",
+      "commit_url": "https://github.com/grafana/grafana/commit/392bce8a031e6e0a5ddef4ff5b49a417ba2193e2",
+      "detected_at": "2026-12-02T02:58:57Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-11-30",
+      "flag": "dataviz.statRefresh",
+      "change": "new",
+      "sha": "26da13f",
+      "commit_url": "https://github.com/grafana/grafana/commit/26da13f79d35bad14c3a4cb5cf64787e5b83fe5c",
+      "detected_at": "2026-12-02T02:58:57Z",
+      "stage": "Experimental"
+    },
+    {
       "date": "2026-11-30",
       "flag": "appPlatform.sdkNatsInformers",
       "change": "new",

@@ -1,11 +1,11 @@
 {
   "source_url": "https://github.com/grafana/grafana/blob/main/pkg/services/featuremgmt/registry.go",
-  "total": 427,
+  "total": 433,
   "counts_by_stage": {
-    "Experimental": 310,
-    "PrivatePreview": 14,
-    "PublicPreview": 45,
-    "GA": 53,
+    "Experimental": 316,
+    "GA": 55,
+    "PublicPreview": 44,
+    "PrivatePreview": 13,
     "Deprecated": 5
   },
   "flags": [
@@ -70,6 +70,11 @@
       "description": "Switch the Grafana Alerting UI from notifications.alerting.grafana.app/v0alpha1 to v1beta1"
     },
     {
+      "name": "alerting.remoteSmtpDisabled",
+      "stage": "Experimental",
+      "description": "Send the [smtp] enabled setting to the remote Alertmanager so it stops sending emails when SMTP is disabled"
+    },
+    {
       "name": "alerting.ruleQuality",
       "stage": "Experimental",
       "description": "Enable the alert quality tab, which surfaces the health of your alert rules and recommends actions to improve them."
@@ -111,7 +116,7 @@
     },
     {
       "name": "alerting.syncExternalAlertmanager",
-      "stage": "PrivatePreview",
+      "stage": "GA",
       "description": "Automatically keeps imported notification configuration up to date with a Mimir or Cortex Alertmanager data source"
     },
     {
@@ -161,7 +166,7 @@
     },
     {
       "name": "alertingImportAlertmanagerAPI",
-      "stage": "PublicPreview",
+      "stage": "GA",
       "description": "Enables the API to import Alertmanager configuration"
     },
     {
@@ -510,6 +515,11 @@
       "description": "Enables Critical User Journey (CUJ) tracking"
     },
     {
+      "name": "dashboard.notebookAnnotations",
+      "stage": "Experimental",
+      "description": "Copies the annotations a dashboard panel shows into a notebook when the panel is added to it"
+    },
+    {
       "name": "dashboard.notebookComments",
       "stage": "Experimental",
       "description": "Enables commenting on Notebook cells"
@@ -715,6 +725,11 @@
       "description": "Handle datasource CRUD requests to the legacy API routes by querying the new datasource api group endpoints behind the scenes."
     },
     {
+      "name": "dataviz.colorByValue",
+      "stage": "Experimental",
+      "description": "Enable the option to color categorical palettes by value"
+    },
+    {
       "name": "dataviz.experimentalColorSchemes",
       "stage": "Experimental",
       "description": "Enables additional experimental color schemes for visualizations."
@@ -723,6 +738,11 @@
       "name": "dataviz.reverseColorScheme",
       "stage": "Experimental",
       "description": "Enable the option to reverse by value color schemes"
+    },
+    {
+      "name": "dataviz.statRefresh",
+      "stage": "Experimental",
+      "description": "Enables the new stat panel"
     },
     {
       "name": "dataviz.tabularNums",
@@ -1023,6 +1043,11 @@
       "name": "grafana.folderPickerFolderEditAccess",
       "stage": "Experimental",
       "description": "Shows folders the user cannot edit as read only in the folder picker, instead of hiding them"
+    },
+    {
+      "name": "grafana.folderPickerSearchFullPath",
+      "stage": "Experimental",
+      "description": "Shows the full path of each folder in the folder picker search results, instead of only its immediate parent"
     },
     {
       "name": "grafana.frontendLegacyAPIHandling",
@@ -1943,6 +1968,11 @@
       "name": "scopeSearchAllLevels",
       "stage": "Experimental",
       "description": "Enable scope search to include all levels of the scope node tree"
+    },
+    {
+      "name": "search.elasticsearchPilot",
+      "stage": "Experimental",
+      "description": "Use the configured Elasticsearch search adapter for the pilot dashboard namespace"
     },
     {
       "name": "search.perResourceFolderTree",
