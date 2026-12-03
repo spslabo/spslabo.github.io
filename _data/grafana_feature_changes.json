@@ -1,6 +1,33 @@
 {
   "changes": [
     {
+      "date": "2026-12-02",
+      "flag": "datasources.chunkedQueries",
+      "change": "new",
+      "sha": "a4f4d29",
+      "commit_url": "https://github.com/grafana/grafana/commit/a4f4d29d968c16a605e9cd55d65707843c9a4315",
+      "detected_at": "2026-12-03T07:46:48Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-12-02",
+      "flag": "grafana.assistantPageCanvas",
+      "change": "new",
+      "sha": "3df6ef7",
+      "commit_url": "https://github.com/grafana/grafana/commit/3df6ef7a4c11c353d29a9d6d69c8d05f5a63ea0e",
+      "detected_at": "2026-12-03T07:46:48Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-12-02",
+      "flag": "datetime.useLuxon",
+      "change": "removed",
+      "sha": "4446cd9",
+      "commit_url": "https://github.com/grafana/grafana/commit/4446cd9c1f2028619b90dbf64ceabc0242f41b5c",
+      "detected_at": "2026-12-03T07:46:48Z",
+      "from_stage": "GA"
+    },
+    {
       "date": "2026-12-01",
       "flag": "dashboard.notebookAnnotations",
       "change": "new",

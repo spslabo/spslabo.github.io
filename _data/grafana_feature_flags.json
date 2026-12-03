@@ -1,9 +1,9 @@
 {
   "source_url": "https://github.com/grafana/grafana/blob/main/pkg/services/featuremgmt/registry.go",
-  "total": 433,
+  "total": 434,
   "counts_by_stage": {
-    "Experimental": 316,
-    "GA": 55,
+    "Experimental": 318,
+    "GA": 54,
     "PublicPreview": 44,
     "PrivatePreview": 13,
     "Deprecated": 5
@@ -287,7 +287,7 @@
     {
       "name": "appPlatform.sdkNatsInformers",
       "stage": "Experimental",
-      "description": "Use Grafana App SDK informers for supported controllers in NATS-enabled deployments"
+      "description": "Use Grafana App SDK informers for supported controllers"
     },
     {
       "name": "appPlatformGrpcClientAuth",
@@ -620,6 +620,11 @@
       "description": "Enables the Metrics Batch API for the Azure Monitor data source, allowing up to 50 resources to be queried in a single request"
     },
     {
+      "name": "datasources.chunkedQueries",
+      "stage": "Experimental",
+      "description": "Use QueryChunkedData instead of QueryData for backend plugin queries, falling back to QueryData when unsupported"
+    },
+    {
       "name": "datasources.chunkedQueryStreaming",
       "stage": "Experimental",
       "description": "Allow requesting query results as chunked jsonl rather than single json blob"
@@ -748,11 +753,6 @@
       "name": "dataviz.tabularNums",
       "stage": "PublicPreview",
       "description": "Enables tabular numerals for visualization legend values"
-    },
-    {
-      "name": "datetime.useLuxon",
-      "stage": "GA",
-      "description": "Uses the Luxon-backed compatibility implementation for Grafana date and time APIs"
     },
     {
       "name": "deletedFolderResourceCleanup",
@@ -908,6 +908,11 @@
       "name": "grafana.announcementBannerDismissible",
       "stage": "GA",
       "description": "Allow admins to make announcement banners dismissible by users"
+    },
+    {
+      "name": "grafana.assistantPageCanvas",
+      "stage": "Experimental",
+      "description": "Lets Grafana Assistant show a conversation's canvas as tabs above the page"
     },
     {
       "name": "grafana.bootdataAnalytics",
