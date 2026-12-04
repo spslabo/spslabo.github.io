@@ -3,8 +3,8 @@
   "total": 434,
   "counts_by_stage": {
     "Experimental": 318,
-    "GA": 54,
-    "PublicPreview": 44,
+    "GA": 56,
+    "PublicPreview": 42,
     "PrivatePreview": 13,
     "Deprecated": 5
   },
@@ -586,7 +586,7 @@
     },
     {
       "name": "dashboardUndoRedo",
-      "stage": "PublicPreview",
+      "stage": "GA",
       "description": "Enables undo/redo in dynamic dashboards"
     },
     {
@@ -966,7 +966,7 @@
     },
     {
       "name": "grafana.dashboardGlobalVariables",
-      "stage": "PublicPreview",
+      "stage": "GA",
       "description": "Enables global and folder-scoped dashboard variables via dashboard.grafana.app"
     },
     {

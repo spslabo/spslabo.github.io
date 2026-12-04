@@ -1,6 +1,26 @@
 {
   "changes": [
     {
+      "date": "2026-12-03",
+      "flag": "dashboardUndoRedo",
+      "change": "stage_change",
+      "sha": "75422d3",
+      "commit_url": "https://github.com/grafana/grafana/commit/75422d36a64145008cb971ee711324075640468f",
+      "detected_at": "2026-12-04T15:01:18Z",
+      "from_stage": "PublicPreview",
+      "to_stage": "GA"
+    },
+    {
+      "date": "2026-12-03",
+      "flag": "grafana.dashboardGlobalVariables",
+      "change": "stage_change",
+      "sha": "5b7058c",
+      "commit_url": "https://github.com/grafana/grafana/commit/5b7058c561d3421420a7c2b501b033d28978c766",
+      "detected_at": "2026-12-04T15:01:18Z",
+      "from_stage": "PublicPreview",
+      "to_stage": "GA"
+    },
+    {
       "date": "2026-12-02",
       "flag": "datasources.chunkedQueries",
       "change": "new",
