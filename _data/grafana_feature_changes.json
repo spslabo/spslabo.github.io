@@ -1,6 +1,53 @@
 {
   "changes": [
     {
+      "date": "2026-12-04",
+      "flag": "text.newFeatures",
+      "change": "stage_change",
+      "sha": "0686a96",
+      "commit_url": "https://github.com/grafana/grafana/commit/0686a963b76a91083d500d07612e1076af12f887",
+      "detected_at": "2026-12-05T15:45:44Z",
+      "from_stage": "PublicPreview",
+      "to_stage": "Deprecated"
+    },
+    {
+      "date": "2026-12-04",
+      "flag": "table.refresh",
+      "change": "stage_change",
+      "sha": "0686a96",
+      "commit_url": "https://github.com/grafana/grafana/commit/0686a963b76a91083d500d07612e1076af12f887",
+      "detected_at": "2026-12-05T15:45:44Z",
+      "from_stage": "Experimental",
+      "to_stage": "PublicPreview"
+    },
+    {
+      "date": "2026-12-04",
+      "flag": "table.autoColumnWidths",
+      "change": "removed",
+      "sha": "0686a96",
+      "commit_url": "https://github.com/grafana/grafana/commit/0686a963b76a91083d500d07612e1076af12f887",
+      "detected_at": "2026-12-05T15:45:44Z",
+      "from_stage": "Experimental"
+    },
+    {
+      "date": "2026-12-04",
+      "flag": "table.paginationPageSize",
+      "change": "removed",
+      "sha": "0686a96",
+      "commit_url": "https://github.com/grafana/grafana/commit/0686a963b76a91083d500d07612e1076af12f887",
+      "detected_at": "2026-12-05T15:45:44Z",
+      "from_stage": "Experimental"
+    },
+    {
+      "date": "2026-12-04",
+      "flag": "table.refreshNewFeatures",
+      "change": "removed",
+      "sha": "0686a96",
+      "commit_url": "https://github.com/grafana/grafana/commit/0686a963b76a91083d500d07612e1076af12f887",
+      "detected_at": "2026-12-05T15:45:44Z",
+      "from_stage": "Experimental"
+    },
+    {
       "date": "2026-12-03",
       "flag": "dashboardUndoRedo",
       "change": "stage_change",
