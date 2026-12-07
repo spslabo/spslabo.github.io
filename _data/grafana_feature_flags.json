@@ -2,9 +2,9 @@
   "source_url": "https://github.com/grafana/grafana/blob/main/pkg/services/featuremgmt/registry.go",
   "total": 431,
   "counts_by_stage": {
-    "Experimental": 314,
-    "GA": 56,
-    "PublicPreview": 42,
+    "Experimental": 313,
+    "GA": 58,
+    "PublicPreview": 41,
     "PrivatePreview": 13,
     "Deprecated": 6
   },
@@ -326,7 +326,7 @@
     },
     {
       "name": "assistant.dashboardPlanning",
-      "stage": "Experimental",
+      "stage": "GA",
       "description": "Enables the assistant-powered Generate dashboard prompt and the plan card that approves the dashboard before it is built"
     },
     {
@@ -1096,7 +1096,7 @@
     },
     {
       "name": "grafana.mobileEditDeprecation",
-      "stage": "PublicPreview",
+      "stage": "GA",
       "description": "Disables dashboard edit mode (manual and assistant-driven) on mobile/small-screen viewports"
     },
     {

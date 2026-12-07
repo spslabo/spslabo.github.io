@@ -1,6 +1,26 @@
 {
   "changes": [
     {
+      "date": "2026-12-07",
+      "flag": "grafana.mobileEditDeprecation",
+      "change": "stage_change",
+      "sha": "d63d2fc",
+      "commit_url": "https://github.com/grafana/grafana/commit/d63d2fcd0fce1bf43790e44ce63acf4e4504fea4",
+      "detected_at": "2026-12-07T19:53:39Z",
+      "from_stage": "PublicPreview",
+      "to_stage": "GA"
+    },
+    {
+      "date": "2026-12-07",
+      "flag": "assistant.dashboardPlanning",
+      "change": "stage_change",
+      "sha": "1590460",
+      "commit_url": "https://github.com/grafana/grafana/commit/159046090bcfe717f330a3d41a681668eed2dd52",
+      "detected_at": "2026-12-07T19:53:39Z",
+      "from_stage": "Experimental",
+      "to_stage": "GA"
+    },
+    {
       "date": "2026-12-04",
       "flag": "text.newFeatures",
       "change": "stage_change",
