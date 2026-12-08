@@ -1,8 +1,8 @@
 {
   "source_url": "https://github.com/grafana/grafana/blob/main/pkg/services/featuremgmt/registry.go",
-  "total": 431,
+  "total": 432,
   "counts_by_stage": {
-    "Experimental": 313,
+    "Experimental": 314,
     "GA": 58,
     "PublicPreview": 41,
     "PrivatePreview": 13,
@@ -585,11 +585,6 @@
       "description": "Enables the Assistant button in the dashboard templates card"
     },
     {
-      "name": "dashboardUndoRedo",
-      "stage": "GA",
-      "description": "Enables undo/redo in dynamic dashboards"
-    },
-    {
       "name": "dashboardValidatorApp",
       "stage": "Experimental",
       "description": "Enables dashboard validator app to run compatibility checks between a dashboard and data source"
@@ -905,6 +900,11 @@
       "description": "Enables global and folder-scoped dashboard variables via dashboard.grafana.app"
     },
     {
+      "name": "grafana.annotationsProxyAPIVersion",
+      "stage": "Experimental",
+      "description": "The annotation.grafana.app API version used by the legacy API migration proxy."
+    },
+    {
       "name": "grafana.announcementBannerDismissible",
       "stage": "GA",
       "description": "Allow admins to make announcement banners dismissible by users"
@@ -1001,7 +1001,7 @@
     },
     {
       "name": "grafana.dashboardVariablesMigration",
-      "stage": "Experimental",
+      "stage": "PublicPreview",
       "description": "Enables the tool that finds identical local variables across dashboards and promotes them to shared variables. Requires grafana.dashboardGlobalVariables"
     },
     {
@@ -1175,6 +1175,11 @@
       "description": "Adds quick edits for a panel's most-changed options to the panel edit popover in dashboard edit mode"
     },
     {
+      "name": "grafana.pluginCatalogDocs",
+      "stage": "Experimental",
+      "description": "Shows a Documentation tab on the plugin details page for plugins that ship catalog docs"
+    },
+    {
       "name": "grafana.pluginExtensionReactElementProps",
       "stage": "Experimental",
       "description": "Pass React elements in plugin extension props by reference"
@@ -1276,7 +1281,7 @@
     },
     {
       "name": "grafana.visualDesignRefresh",
-      "stage": "PublicPreview",
+      "stage": "GA",
       "description": "Enables the new visual design refresh for the Grafana UI"
     },
     {
