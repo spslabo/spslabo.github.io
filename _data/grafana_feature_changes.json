@@ -1,6 +1,42 @@
 {
   "changes": [
     {
+      "date": "2026-12-09",
+      "flag": "alerting.watchersBanner",
+      "change": "removed",
+      "sha": "c3c6c2f",
+      "commit_url": "https://github.com/grafana/grafana/commit/c3c6c2fb36cdf7b1172b10f80c82e74a4b45c489",
+      "detected_at": "2026-12-09T21:19:11Z",
+      "from_stage": "Experimental"
+    },
+    {
+      "date": "2026-12-09",
+      "flag": "alertingNavigationV2",
+      "change": "removed",
+      "sha": "913f379",
+      "commit_url": "https://github.com/grafana/grafana/commit/913f3795f95372422fad647a459848fe7567e1b6",
+      "detected_at": "2026-12-09T21:19:11Z",
+      "from_stage": "GA"
+    },
+    {
+      "date": "2026-12-08",
+      "flag": "grafana.megaMenuResizable",
+      "change": "new",
+      "sha": "a697c70",
+      "commit_url": "https://github.com/grafana/grafana/commit/a697c70b3beed98a044194a927807165a6ea3323",
+      "detected_at": "2026-12-09T21:19:11Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-12-08",
+      "flag": "datasources.useNewStackInfoToSettingsCache",
+      "change": "removed",
+      "sha": "c2762f2",
+      "commit_url": "https://github.com/grafana/grafana/commit/c2762f2c969e6b2ac3613a95cb840761cf20125d",
+      "detected_at": "2026-12-09T21:19:11Z",
+      "from_stage": "GA"
+    },
+    {
       "date": "2026-12-08",
       "flag": "grafana.visualDesignRefresh",
       "change": "stage_change",

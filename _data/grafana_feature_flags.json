@@ -1,9 +1,9 @@
 {
   "source_url": "https://github.com/grafana/grafana/blob/main/pkg/services/featuremgmt/registry.go",
-  "total": 432,
+  "total": 430,
   "counts_by_stage": {
     "Experimental": 314,
-    "GA": 58,
+    "GA": 56,
     "PublicPreview": 41,
     "PrivatePreview": 13,
     "Deprecated": 6
@@ -120,11 +120,6 @@
       "description": "Automatically keeps imported notification configuration up to date with a Mimir or Cortex Alertmanager data source"
     },
     {
-      "name": "alerting.watchersBanner",
-      "stage": "Experimental",
-      "description": "Show the Assistant Watchers banner on the alert rule list. Watchers are only available in Grafana Cloud."
-    },
-    {
       "name": "alertingAIAnalyzeCentralStateHistory",
       "stage": "Experimental",
       "description": "Enable AI-analyze central state history."
@@ -188,11 +183,6 @@
       "name": "alertingMigrationWizardUI",
       "stage": "PublicPreview",
       "description": "Enables the migration wizard UI to migrate alert rules and notification resources from external sources to Grafana Alerting"
-    },
-    {
-      "name": "alertingNavigationV2",
-      "stage": "GA",
-      "description": "Enables the new Alerting navigation structure with improved menu grouping"
     },
     {
       "name": "alertingNotificationHistory",
@@ -690,11 +680,6 @@
       "description": "Guard embedded Team LBAC rules against external datasource Kubernetes API writes"
     },
     {
-      "name": "datasources.useNewStackInfoToSettingsCache",
-      "stage": "GA",
-      "description": "Use the new cache for datasource.StackInfoToSettings, backend flag"
-    },
-    {
       "name": "datasourcesApiServerEnableHealthEndpoint",
       "stage": "Experimental",
       "description": "Handle datasource health requests to the legacy API routes by querying the new datasource api group endpoints behind the scenes."
@@ -1088,6 +1073,11 @@
       "name": "grafana.megaMenuPeekAndDock",
       "stage": "Experimental",
       "description": "Opens the mega menu over the page while the pointer rests on its toggle, and docks it when the toggle is clicked on wide screens. The toggle in the docked menu's header closes it, in place of the footer's dock button"
+    },
+    {
+      "name": "grafana.megaMenuResizable",
+      "stage": "Experimental",
+      "description": "Lets users resize the mega menu by dragging a handle on its edge"
     },
     {
       "name": "grafana.meticulousAIMode",
