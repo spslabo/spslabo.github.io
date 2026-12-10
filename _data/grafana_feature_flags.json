@@ -1,10 +1,10 @@
 {
   "source_url": "https://github.com/grafana/grafana/blob/main/pkg/services/featuremgmt/registry.go",
-  "total": 430,
+  "total": 432,
   "counts_by_stage": {
-    "Experimental": 314,
+    "Experimental": 313,
     "GA": 56,
-    "PublicPreview": 41,
+    "PublicPreview": 44,
     "PrivatePreview": 13,
     "Deprecated": 6
   },
@@ -350,6 +350,11 @@
       "description": "Route user permission searches through embedded AuthZ."
     },
     {
+      "name": "authz.legacyUserPermissionsSearchShadow",
+      "stage": "Experimental",
+      "description": "Compare local user permission searches with embedded AuthZ when authz.legacyUserPermissionsSearch is enabled."
+    },
+    {
       "name": "authz.legacyUserPermissionsShadow",
       "stage": "Experimental",
       "description": "Compare local permissions with embedded AuthZ in the background when authz.legacyUserPermissions is enabled."
@@ -638,6 +643,11 @@
       "name": "datasources.gatewayRateLimits",
       "stage": "Experimental",
       "description": "Enable support for query gateway rate limits"
+    },
+    {
+      "name": "datasources.jsonQueryDataFormat",
+      "stage": "PublicPreview",
+      "description": "Requests the JSON data frame wire format from backend plugins for unary QueryData"
     },
     {
       "name": "datasources.loadOpenAPI",
@@ -2051,12 +2061,12 @@
     },
     {
       "name": "suggestedDashboards",
-      "stage": "Experimental",
-      "description": "Displays datasource provisioned and community dashboards in dashboard empty page, only when coming from datasource configuration page"
+      "stage": "PublicPreview",
+      "description": "Displays data source provisioned and community dashboards in dashboard empty page, only when coming from data source configuration page"
     },
     {
       "name": "suggestedDashboardsAssistantButton",
-      "stage": "Experimental",
+      "stage": "PublicPreview",
       "description": "Enables the 'Customize with Assistant' button on suggested dashboard cards"
     },
     {
