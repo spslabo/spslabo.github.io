@@ -1,6 +1,25 @@
 {
   "changes": [
     {
+      "date": "2026-12-11",
+      "flag": "grafana.panelOptionInterpolation",
+      "change": "stage_change",
+      "sha": "657d5cd",
+      "commit_url": "https://github.com/grafana/grafana/commit/657d5cd022708b1969555159a8983e1ee31f1702",
+      "detected_at": "2026-12-11T23:43:05Z",
+      "from_stage": "Experimental",
+      "to_stage": "PublicPreview"
+    },
+    {
+      "date": "2026-12-11",
+      "flag": "grafana.cujTracking",
+      "change": "new",
+      "sha": "8f3f147",
+      "commit_url": "https://github.com/grafana/grafana/commit/8f3f147fd10f30692f4fc0812d1a4a54c63bc22d",
+      "detected_at": "2026-12-11T23:43:05Z",
+      "stage": "Experimental"
+    },
+    {
       "date": "2026-12-10",
       "flag": "suggestedDashboards",
       "change": "stage_change",

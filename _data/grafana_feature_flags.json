@@ -1,10 +1,10 @@
 {
   "source_url": "https://github.com/grafana/grafana/blob/main/pkg/services/featuremgmt/registry.go",
-  "total": 432,
+  "total": 433,
   "counts_by_stage": {
     "Experimental": 313,
     "GA": 56,
-    "PublicPreview": 44,
+    "PublicPreview": 45,
     "PrivatePreview": 13,
     "Deprecated": 6
   },
@@ -507,7 +507,7 @@
     {
       "name": "cujTracking",
       "stage": "Experimental",
-      "description": "Enables Critical User Journey (CUJ) tracking"
+      "description": "Deprecated: replaced by grafana.cujTracking. Enables Critical User Journey (CUJ) tracking"
     },
     {
       "name": "dashboard.notebookAnnotations",
@@ -940,6 +940,11 @@
       "description": "Route any calls to legacy correlations endpoints to call through to app platform"
     },
     {
+      "name": "grafana.cujTracking",
+      "stage": "Experimental",
+      "description": "Enables Critical User Journey (CUJ) tracking"
+    },
+    {
       "name": "grafana.customDashboardTemplates",
       "stage": "PublicPreview",
       "description": "Enables custom dashboard templates for enterprise"
@@ -1161,7 +1166,7 @@
     },
     {
       "name": "grafana.panelOptionInterpolation",
-      "stage": "Experimental",
+      "stage": "PublicPreview",
       "description": "Enables setting panel field config options from dashboard variable expressions on v2 dashboards"
     },
     {
