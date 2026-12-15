@@ -1,8 +1,8 @@
 {
   "source_url": "https://github.com/grafana/grafana/blob/main/pkg/services/featuremgmt/registry.go",
-  "total": 433,
+  "total": 435,
   "counts_by_stage": {
-    "Experimental": 313,
+    "Experimental": 315,
     "GA": 56,
     "PublicPreview": 45,
     "PrivatePreview": 13,
@@ -68,6 +68,11 @@
       "name": "alerting.notificationsAPIV1Beta1",
       "stage": "Experimental",
       "description": "Switch the Grafana Alerting UI from notifications.alerting.grafana.app/v0alpha1 to v1beta1"
+    },
+    {
+      "name": "alerting.optimizer",
+      "stage": "Experimental",
+      "description": "Enable published findings in the Optimizer tab on the alert quality page."
     },
     {
       "name": "alerting.remoteSmtpDisabled",
@@ -518,6 +523,11 @@
       "name": "dashboard.notebookComments",
       "stage": "Experimental",
       "description": "Enables commenting on Notebook cells"
+    },
+    {
+      "name": "dashboard.notebookCreatePage",
+      "stage": "Experimental",
+      "description": "Adds a Create page action to notebooks that asks Grafana Assistant to build a Page telling the notebook's story"
     },
     {
       "name": "dashboard.notebooks",

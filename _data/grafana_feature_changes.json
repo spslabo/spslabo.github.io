@@ -1,6 +1,24 @@
 {
   "changes": [
     {
+      "date": "2026-12-14",
+      "flag": "dashboard.notebookCreatePage",
+      "change": "new",
+      "sha": "12bcd69",
+      "commit_url": "https://github.com/grafana/grafana/commit/12bcd69f907f4dbfe4df646708196358a213608d",
+      "detected_at": "2026-12-15T02:08:01Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-12-14",
+      "flag": "alerting.optimizer",
+      "change": "new",
+      "sha": "b130847",
+      "commit_url": "https://github.com/grafana/grafana/commit/b130847f35143ba16b58c888df7eabdd78684d64",
+      "detected_at": "2026-12-15T02:08:01Z",
+      "stage": "Experimental"
+    },
+    {
       "date": "2026-12-11",
       "flag": "grafana.panelOptionInterpolation",
       "change": "stage_change",
