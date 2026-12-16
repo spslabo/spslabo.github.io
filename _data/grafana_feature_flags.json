@@ -2,9 +2,9 @@
   "source_url": "https://github.com/grafana/grafana/blob/main/pkg/services/featuremgmt/registry.go",
   "total": 435,
   "counts_by_stage": {
-    "Experimental": 315,
-    "GA": 56,
-    "PublicPreview": 45,
+    "Experimental": 317,
+    "GA": 55,
+    "PublicPreview": 44,
     "PrivatePreview": 13,
     "Deprecated": 6
   },
@@ -75,6 +75,11 @@
       "description": "Enable published findings in the Optimizer tab on the alert quality page."
     },
     {
+      "name": "alerting.prometheusConversionRuleSequences",
+      "stage": "Experimental",
+      "description": "Writes rule groups imported through the Prometheus conversion API through the rules API, with a rule sequence for each group that has a recording rule"
+    },
+    {
       "name": "alerting.remoteSmtpDisabled",
       "stage": "Experimental",
       "description": "Send the [smtp] enabled setting to the remote Alertmanager so it stops sending emails when SMTP is disabled"
@@ -93,11 +98,6 @@
       "name": "alerting.ruleQualityFixAll",
       "stage": "Experimental",
       "description": "Enable bulk fixes for alert rule quality issues on the alert quality page."
-    },
-    {
-      "name": "alerting.ruleQualityTeamPolicies",
-      "stage": "Experimental",
-      "description": "Enable team-scoped alert rule quality policies, one per team, alongside the org policy."
     },
     {
       "name": "alerting.ruleReviews",
@@ -530,6 +530,11 @@
       "description": "Adds a Create page action to notebooks that asks Grafana Assistant to build a Page telling the notebook's story"
     },
     {
+      "name": "dashboard.notebookFolders",
+      "stage": "Experimental",
+      "description": "Lets notebooks be organized in folders: a folder tree in the notebooks list, moving notebooks, and a folder picker when creating one"
+    },
+    {
       "name": "dashboard.notebooks",
       "stage": "PublicPreview",
       "description": "Enable notebooks, a resource in the dashboard API group for mixing text cells, code cells, and visualization panels"
@@ -925,6 +930,11 @@
       "description": "Enable tracking of bootdata property access"
     },
     {
+      "name": "grafana.browseResourcesRedirect",
+      "stage": "Experimental",
+      "description": "Redirects the Dashboards and Notebooks lists to Browse resources when the app is available"
+    },
+    {
       "name": "grafana.cmdkDashboardTags",
       "stage": "Experimental",
       "description": "Shows dashboard tags in the command palette"
@@ -1108,11 +1118,6 @@
       "name": "grafana.meticulousAIMode",
       "stage": "Experimental",
       "description": ""
-    },
-    {
-      "name": "grafana.mobileEditDeprecation",
-      "stage": "GA",
-      "description": "Disables dashboard edit mode (manual and assistant-driven) on mobile/small-screen viewports"
     },
     {
       "name": "grafana.mtFallback",
@@ -2133,11 +2138,6 @@
       "name": "tracesDrilldownTimeSeeker",
       "stage": "Experimental",
       "description": "Enables the time seeker in traces drilldown"
-    },
-    {
-      "name": "transformationsEmptyPlaceholder",
-      "stage": "PublicPreview",
-      "description": "Show transformation quick-start cards in empty transformations state"
     },
     {
       "name": "ttlPluginInstanceManager",

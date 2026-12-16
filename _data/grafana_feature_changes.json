@@ -1,6 +1,60 @@
 {
   "changes": [
     {
+      "date": "2026-12-15",
+      "flag": "dashboard.notebookFolders",
+      "change": "new",
+      "sha": "428ed5f",
+      "commit_url": "https://github.com/grafana/grafana/commit/428ed5f74d39dc66143a252a6e526d1ebeddcddb",
+      "detected_at": "2026-12-16T02:27:37Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-12-15",
+      "flag": "grafana.browseResourcesRedirect",
+      "change": "new",
+      "sha": "563da69",
+      "commit_url": "https://github.com/grafana/grafana/commit/563da69b4f4df821f9d3226a5da6366a6e2fe8e7",
+      "detected_at": "2026-12-16T02:27:37Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-12-15",
+      "flag": "alerting.prometheusConversionRuleSequences",
+      "change": "new",
+      "sha": "7d3e4e7",
+      "commit_url": "https://github.com/grafana/grafana/commit/7d3e4e7de3f0782eafb2be82f3abea6e52509684",
+      "detected_at": "2026-12-16T02:27:37Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-12-15",
+      "flag": "alerting.ruleQualityTeamPolicies",
+      "change": "removed",
+      "sha": "1cf3f4e",
+      "commit_url": "https://github.com/grafana/grafana/commit/1cf3f4e2c7378bed309b35fb65db45bef6430d00",
+      "detected_at": "2026-12-16T02:27:37Z",
+      "from_stage": "Experimental"
+    },
+    {
+      "date": "2026-12-15",
+      "flag": "grafana.mobileEditDeprecation",
+      "change": "removed",
+      "sha": "1ede564",
+      "commit_url": "https://github.com/grafana/grafana/commit/1ede564c6d6094acc5cff80b0dd29d4de24bee77",
+      "detected_at": "2026-12-16T02:27:37Z",
+      "from_stage": "GA"
+    },
+    {
+      "date": "2026-12-15",
+      "flag": "transformationsEmptyPlaceholder",
+      "change": "removed",
+      "sha": "451fb93",
+      "commit_url": "https://github.com/grafana/grafana/commit/451fb93c35ca89ae63c3aa3f38912b5832e78cd3",
+      "detected_at": "2026-12-16T02:27:37Z",
+      "from_stage": "PublicPreview"
+    },
+    {
       "date": "2026-12-14",
       "flag": "dashboard.notebookCreatePage",
       "change": "new",
