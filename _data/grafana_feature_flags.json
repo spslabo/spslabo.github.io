@@ -1,10 +1,10 @@
 {
   "source_url": "https://github.com/grafana/grafana/blob/main/pkg/services/featuremgmt/registry.go",
-  "total": 435,
+  "total": 438,
   "counts_by_stage": {
-    "Experimental": 317,
-    "GA": 55,
-    "PublicPreview": 44,
+    "Experimental": 318,
+    "GA": 58,
+    "PublicPreview": 43,
     "PrivatePreview": 13,
     "Deprecated": 6
   },
@@ -305,6 +305,11 @@
       "description": "Registers an API server for each backend app plugin exposing a settings endpoint"
     },
     {
+      "name": "appplugins.rewriteLegacyAPIs",
+      "stage": "Experimental",
+      "description": "Serve legacy app plugin settings, health, resources, and proxy endpoints from the app plugin settings API. Requires router middleware, appplugins.registerAPIServer, and the plugins.grafana.app metadata API"
+    },
+    {
       "name": "assistant.dashboard.artifacts",
       "stage": "Experimental",
       "description": "Previews the dashboard changes a plugin such as Grafana Assistant proposes, and lets plugins reload and embed dashboards with them"
@@ -348,6 +353,11 @@
       "name": "authz.legacyUserPermissions",
       "stage": "Experimental",
       "description": "Load legacy Access Control permissions through embedded AuthZ."
+    },
+    {
+      "name": "authz.legacyUserPermissionsRemote",
+      "stage": "Experimental",
+      "description": "Send legacy Access Control permission loading to the remote AuthZ service instead of embedded AuthZ, when authz.legacyUserPermissions is enabled."
     },
     {
       "name": "authz.legacyUserPermissionsSearch",
@@ -1016,18 +1026,23 @@
     },
     {
       "name": "grafana.dashboardSidebarExplicitOpen",
-      "stage": "Experimental",
+      "stage": "GA",
       "description": "In dashboard edit mode, opens the sidebar only through explicit user actions and keeps it closed until explicitly reopened"
     },
     {
       "name": "grafana.dashboardVariablesMigration",
-      "stage": "PublicPreview",
+      "stage": "GA",
       "description": "Enables the tool that finds identical local variables across dashboards and promotes them to shared variables. Requires grafana.dashboardGlobalVariables"
     },
     {
       "name": "grafana.dedicatedGrafanaComProxyAPIToken",
       "stage": "Experimental",
       "description": "Use a dedicated auth token for Grafana.com proxy requests and plugin installs"
+    },
+    {
+      "name": "grafana.deprecationsV14",
+      "stage": "Experimental",
+      "description": "Preview replacements for deprecated APIs ahead of Grafana 14"
     },
     {
       "name": "grafana.draftDashboards",
@@ -1171,7 +1186,7 @@
     },
     {
       "name": "grafana.panelActionsPopover",
-      "stage": "Experimental",
+      "stage": "GA",
       "description": "Replaces the dashboard panel menu button and hover widget with a panel actions popover in view and edit mode"
     },
     {

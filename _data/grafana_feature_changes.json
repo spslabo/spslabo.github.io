@@ -1,6 +1,63 @@
 {
   "changes": [
     {
+      "date": "2026-12-17",
+      "flag": "authz.legacyUserPermissionsRemote",
+      "change": "new",
+      "sha": "e492b07",
+      "commit_url": "https://github.com/grafana/grafana/commit/e492b071a38c676f149d3207a58ce00a44891280",
+      "detected_at": "2026-12-17T13:24:55Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-12-17",
+      "flag": "appplugins.rewriteLegacyAPIs",
+      "change": "new",
+      "sha": "7099d10",
+      "commit_url": "https://github.com/grafana/grafana/commit/7099d10c317ab46f6d0882af2573f21cc7df5d7d",
+      "detected_at": "2026-12-17T13:24:55Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-12-17",
+      "flag": "grafana.deprecationsV14",
+      "change": "new",
+      "sha": "72b854d",
+      "commit_url": "https://github.com/grafana/grafana/commit/72b854da03dc20381bc6c8ee022550b464ed8736",
+      "detected_at": "2026-12-17T13:24:55Z",
+      "stage": "Experimental"
+    },
+    {
+      "date": "2026-12-17",
+      "flag": "grafana.panelActionsPopover",
+      "change": "stage_change",
+      "sha": "3ee72e1",
+      "commit_url": "https://github.com/grafana/grafana/commit/3ee72e152fbe565f0fb523cab867cd63fbe69bf0",
+      "detected_at": "2026-12-17T13:24:55Z",
+      "from_stage": "Experimental",
+      "to_stage": "GA"
+    },
+    {
+      "date": "2026-12-17",
+      "flag": "grafana.dashboardSidebarExplicitOpen",
+      "change": "stage_change",
+      "sha": "3ee72e1",
+      "commit_url": "https://github.com/grafana/grafana/commit/3ee72e152fbe565f0fb523cab867cd63fbe69bf0",
+      "detected_at": "2026-12-17T13:24:55Z",
+      "from_stage": "Experimental",
+      "to_stage": "GA"
+    },
+    {
+      "date": "2026-12-16",
+      "flag": "grafana.dashboardVariablesMigration",
+      "change": "stage_change",
+      "sha": "e400b0c",
+      "commit_url": "https://github.com/grafana/grafana/commit/e400b0c0012ef0435f77699d3ecec5f7054f68c7",
+      "detected_at": "2026-12-17T13:24:55Z",
+      "from_stage": "PublicPreview",
+      "to_stage": "GA"
+    },
+    {
       "date": "2026-12-15",
       "flag": "dashboard.notebookFolders",
       "change": "new",
