@@ -1,10 +1,10 @@
 {
   "source_url": "https://github.com/grafana/grafana/blob/main/pkg/services/featuremgmt/registry.go",
-  "total": 438,
+  "total": 437,
   "counts_by_stage": {
     "Experimental": 318,
     "GA": 58,
-    "PublicPreview": 43,
+    "PublicPreview": 42,
     "PrivatePreview": 13,
     "Deprecated": 6
   },
@@ -1398,11 +1398,6 @@
       "name": "jaegerEnableGrpcEndpoint",
       "stage": "Experimental",
       "description": "Enable querying trace data through Jaeger's gRPC endpoint (HTTP)"
-    },
-    {
-      "name": "jitterAlertRulesWithinGroups",
-      "stage": "PublicPreview",
-      "description": "Distributes alert rule evaluations more evenly over time, including spreading out rules within the same group. Disables sequential evaluation if enabled."
     },
     {
       "name": "kubernetesAuthInfoApi",
