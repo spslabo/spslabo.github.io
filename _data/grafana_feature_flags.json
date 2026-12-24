@@ -1,8 +1,8 @@
 {
   "source_url": "https://github.com/grafana/grafana/blob/main/pkg/services/featuremgmt/registry.go",
-  "total": 437,
+  "total": 435,
   "counts_by_stage": {
-    "Experimental": 318,
+    "Experimental": 316,
     "GA": 58,
     "PublicPreview": 42,
     "PrivatePreview": 13,
@@ -88,6 +88,11 @@
       "name": "alerting.ruleQuality",
       "stage": "Experimental",
       "description": "Enable the alert quality tab, which surfaces the health of your alert rules and recommends actions to improve them."
+    },
+    {
+      "name": "alerting.ruleQualityBackendChecks",
+      "stage": "Experimental",
+      "description": "Read the alert quality list and score from the backend instead of computing them in the browser."
     },
     {
       "name": "alerting.ruleQualityFix",
@@ -578,21 +583,6 @@
       "name": "dashboards.disablePublicDashboards",
       "stage": "Experimental",
       "description": "Disables public dashboards for the stack"
-    },
-    {
-      "name": "dashboards.libraryPanelHorizontalRepeatFullWidth",
-      "stage": "Experimental",
-      "description": "Expands a horizontal repeat copied from a library panel definition to the full grid width, matching how horizontal repeats on dashboard panels are laid out"
-    },
-    {
-      "name": "dashboards.libraryPanelRepeatFromServerResolution",
-      "stage": "Experimental",
-      "description": "Migrates a library panel repeat on the frontend only when the server did not already resolve it, instead of deciding from dashboard sharing state"
-    },
-    {
-      "name": "dashboards.publicDashboardBadgeFromApi",
-      "stage": "Experimental",
-      "description": "Resolves the dashboard toolbar public-share badge from the public dashboards API instead of the access.isPublic field on /dto"
     },
     {
       "name": "dashboardTemplates",
