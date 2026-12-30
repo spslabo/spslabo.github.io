@@ -1,6 +1,33 @@
 {
   "changes": [
     {
+      "date": "2026-12-29",
+      "flag": "flameGraph.tableNg",
+      "change": "removed",
+      "sha": "6518a04",
+      "commit_url": "https://github.com/grafana/grafana/commit/6518a04d73dacb65e9cb5656cfdc3023e942c40f",
+      "detected_at": "2026-12-30T14:30:25Z",
+      "from_stage": "GA"
+    },
+    {
+      "date": "2026-12-29",
+      "flag": "rawPrometheus.tableNg",
+      "change": "removed",
+      "sha": "6518a04",
+      "commit_url": "https://github.com/grafana/grafana/commit/6518a04d73dacb65e9cb5656cfdc3023e942c40f",
+      "detected_at": "2026-12-30T14:30:25Z",
+      "from_stage": "GA"
+    },
+    {
+      "date": "2026-12-29",
+      "flag": "table.inspectDataTableNG",
+      "change": "removed",
+      "sha": "6518a04",
+      "commit_url": "https://github.com/grafana/grafana/commit/6518a04d73dacb65e9cb5656cfdc3023e942c40f",
+      "detected_at": "2026-12-30T14:30:25Z",
+      "from_stage": "GA"
+    },
+    {
       "date": "2026-12-23",
       "flag": "alerting.ruleQualityBackendChecks",
       "change": "new",
